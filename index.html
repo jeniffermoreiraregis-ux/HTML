@@ -8,6 +8,12 @@
 <body>
     <header class="header">
     <h1>Loja Online de Informatica</h1>
+
+    <iframe width="" height="" src="https://www.youtube.com/watch?v=WULwZ6v_Ai8" 
+    title="Informática Básica: O que é um computador? Conheça alguns conceitos fundamentais da computação.
+">
+    </iframe>
+
     <nav>
         <ul>
             <li><a href="#Home">Home</a></li>
@@ -21,12 +27,18 @@
         <section class="products">
             <h2>Produtos em destaque</h2>
 
-            <a href="aulaHTML8.html">Preço dos produtos</a>
+            <a href="aulaHTML7.2.html">Preço dos produtos</a>
 
             <article class="product">
                 <h3>Produto 1</h3>
                 <p>Notebook.</p>
             </article>
+
+            <figure>
+                <img src="https://media.istockphoto.com/id/2120395013/pt/foto/laptop-image.webp?a=1&b=1&s=612x612&w=0&k=20&c=hi6u27lHwXi1BgDKer1xKlyTUuX6CtwZR32HbGihIk8="
+                width="400" height="400" alt="Imagens de Notebook | Baixe imagens gratuitas na Unsplash" loading="lazy">
+                <figcaption>Notebook</figcaption>
+            </figure>
 
             <article class="product">
                 <h3>Produto 2</h3>
@@ -48,6 +60,42 @@
                 <p>Fone.</p>
             </article>
 
+        </section>
+
+        <section>
+            <form action="" method="post">
+                <fieldset>
+                    <legend> Dados Do Usuario </legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome!">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email" required placeholder="exemplo@gmail.com">
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" required minlength="6">
+                    <label for="idade">Idade:</label>
+                    <input type="number" id="idade" name="idade" min="18" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Categorias e Preferências</legend>
+                    <label for="categorias">Categorias de Interesse</label>
+                    <select name="categorias" id="categorias">
+                        <option value="eletronicos">Eletronicos</option>
+                        <option value="mobilia">Mobiliario</option>
+                        <option value="roupas">Roupas</option>
+                    </select>
+                    <br>
+                    <label for="preferencias">Preferencias:</label>
+                    <label><input type="checkbox" name="promo">Receber promoçoes por email</label>
+                    <label><input type="checkbox" name="novidades">Receber novidades por email</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Mensagem</legend>
+                    <textarea name="mensagem" id="mensagem"></textarea>
+                </fieldset>
+                <button type="submit">Enviar Formulario</button>
+            </form>
         </section>
 
         <section id="Contatos">
