@@ -1,0 +1,49 @@
+/*Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Corpo da pagina*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/*Cabeçalho*/
+.header {
+    background-color: #1e90ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/*Banner*/
+.banner {
+    background-color: #e3f2fd;
+    padding: 20xp;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+/*seçao de produtos*/
+.products {
+    margin: 20px;
+}
+
+/*Cards de produtos*/
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px ;
+}
+
+
+
+
+
+
